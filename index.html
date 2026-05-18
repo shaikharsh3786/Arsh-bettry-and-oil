@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arsh Battery and Oil | Car Battery | Bike Battery | Engine Oil</title>
+
+  <meta name="description" content="Arsh Battery and Oil - Car Battery, Bike Battery, Engine Oil, Home Delivery and Battery Replacement Service in Ahmedabad." />
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+      line-height:1.6;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    header{
+      background:#111;
+      border-bottom:2px solid red;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 0;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:red;
+    }
+
+    .menu a{
+      color:white;
+      margin-left:20px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .menu a:hover{
+      color:red;
+    }
+
+    .hero{
+      background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+      url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=1400&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      padding:120px 20px;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:50px;
+      color:red;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      max-width:800px;
+      margin:auto;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:red;
+      color:white;
+      border-radius:5px;
+      margin:10px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:white;
+      color:red;
+    }
+
+    section{
+      padding:70px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      color:red;
+      margin-bottom:40px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      padding:30px;
+      border-radius:10px;
+      border:1px solid #333;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      border-color:red;
+    }
+
+    .card h3{
+      color:red;
+      margin-bottom:15px;
+    }
+
+    .brands{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .brand-box{
+      background:#1c1c1c;
+      padding:20px 40px;
+      border-radius:8px;
+      border:1px solid #333;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    .reviews{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:20px;
+    }
+
+    .review{
+      background:#1a1a1a;
+      padding:25px;
+      border-radius:10px;
+      border-left:4px solid red;
+    }
+
+    .review h4{
+      color:red;
+      margin-top:15px;
+    }
+
+    form{
+      max-width:700px;
+      margin:auto;
+      background:#1a1a1a;
+      padding:40px;
+      border-radius:10px;
+    }
+
+    form input,
+    form textarea{
+      width:100%;
+      padding:15px;
+      margin-bottom:20px;
+      border:none;
+      background:#111;
+      color:white;
+      border-radius:5px;
+    }
+
+    form button{
+      width:100%;
+      padding:15px;
+      background:red;
+      color:white;
+      border:none;
+      border-radius:5px;
+      font-size:18px;
+      font-weight:bold;
+      cursor:pointer;
+    }
+
+    footer{
+      background:#000;
+      padding:40px 20px;
+      text-align:center;
+      border-top:2px solid red;
+    }
+
+    .footer-links a{
+      color:white;
+      margin:0 10px;
+    }
+
+    .footer-links a:hover{
+      color:red;
+    }
+
+    .whatsapp-float{
+      position:fixed;
+      width:60px;
+      height:60px;
+      bottom:20px;
+      right:20px;
+      background:#25d366;
+      color:white;
+      border-radius:50%;
+      text-align:center;
+      font-size:30px;
+      box-shadow:2px 2px 5px rgba(0,0,0,0.3);
+      z-index:100;
+      line-height:60px;
+    }
+
+    iframe{
+      width:100%;
+      border:none;
+      border-radius:10px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:35px;
+      }
+
+      .menu{
+        display:none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Arsh Battery & Oil</div>
+
+      <div class="menu">
+        <a href="#services">Services</a>
+        <a href="#brands">Brands</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Best Car & Bike Battery Shop in Ahmedabad</h1>
+
+    <p>
+      Exide, Amaron, Power Zone Batteries, Engine Oil, 
+      Home Delivery & Instant Battery Replacement Service.
+    </p>
+
+    <a href="tel:+919723202218" class="btn">Call Now</a>
+
+    <a href="https://wa.me/919723202218" class="btn">
+      WhatsApp Now
+    </a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>Car Battery</h3>
+        <p>
+          High quality car batteries with warranty and fast installation service.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Bike Battery</h3>
+        <p>
+          Reliable bike batteries for all major brands and models.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Engine Oil</h3>
+        <p>
+          Premium engine oils for smooth engine performance and long life.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Home Delivery</h3>
+        <p>
+          Fast battery and engine oil home delivery across Ahmedabad.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Battery Replacement</h3>
+        <p>
+          Instant battery replacement service at your location.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Emergency Support</h3>
+        <p>
+          Quick roadside battery support and assistance.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="brands">
+  <div class="container">
+
+    <h2 class="section-title">Brands We Sell</h2>
+
+    <div class="brands">
+
+      <div class="brand-box">Exide</div>
+
+      <div class="brand-box">Amaron</div>
+
+      <div class="brand-box">Power Zone</div>
+
+      <div class="brand-box">Other Brands</div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="container">
+
+    <h2 class="section-title">Customer Reviews</h2>
+
+    <div class="reviews">
+
+      <div class="review">
+        <p>
+          Excellent battery service and quick installation. Highly recommended.
+        </p>
+        <h4>- Rahul Patel</h4>
+      </div>
+
+      <div class="review">
+        <p>
+          Very fast home delivery and genuine battery products.
+        </p>
+        <h4>- Imran Shaikh</h4>
+      </div>
+
+      <div class="review">
+        <p>
+          Best battery shop near Sarkhej with affordable pricing.
+        </p>
+        <h4>- Faisal Khan</h4>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <form action="YOUR_SMTP_PHP_FILE.php" method="POST">
+
+      <input type="text" name="name" placeholder="Your Name" required>
+
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+
+      <input type="email" name="email" placeholder="Email Address">
+
+      <textarea name="message" rows="6" placeholder="Your Enquiry"></textarea>
+
+      <button type="submit">Submit Enquiry</button>
+
+    </form>
+
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Visit Our Shop</h2>
+
+    <p style="text-align:center; margin-bottom:30px;">
+      Five Income Chambers Beside 7 Hotel Opposite Saber Circuit 
+      Sanand Cross Road Sarkhej SBI Ahmedabad 382210
+    </p>
+
+    <div style="text-align:center; margin-bottom:30px;">
+      <a class="btn" target="_blank"
+      href="https://maps.google.com/?q=Five+Income+Chambers+Beside+7+Hotel+Opposite+Saber+Circuit+Sanand+Cross+Road+Sarkhej+SBI+Ahmedabad+382210">
+      Open Google Maps
+      </a>
+    </div>
+
+    <iframe
+      src="https://maps.google.com/maps?q=Ahmedabad&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      height="400">
+    </iframe>
+
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="container">
+
+    <h2 class="section-title">Privacy Policy</h2>
+
+    <p>
+      We respect your privacy. Customer information submitted on this website
+      is kept secure and never sold to third parties. Information is only used
+      for service, support, delivery and communication purposes.
+    </p>
+
+  </div>
+</section>
+
+<section id="terms">
+  <div class="container">
+
+    <h2 class="section-title">User Agreement</h2>
+
+    <p>
+      By using this website, you agree to provide accurate information while
+      submitting enquiries. Product availability and prices may change without
+      prior notice. Warranty depends on brand company policies.
+    </p>
+
+  </div>
+</section>
+
+<footer>
+
+  <h2>Arsh Battery & Oil</h2>
+
+  <p style="margin-top:10px;">
+    Phone: 9723202218
+  </p>
+
+  <p style="margin-top:10px;">
+    Ahmedabad, Gujarat
+  </p>
+
+  <div class="footer-links" style="margin-top:20px;">
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">User Agreement</a>
+  </div>
+
+  <p style="margin-top:20px;">
+    © 2026 Arsh Battery & Oil. All Rights Reserved.
+  </p>
+
+</footer>
+
+<a class="whatsapp-float"
+href="https://wa.me/919723202218"
+target="_blank">
+💬
+</a>
+
+</body>
+</html>
